@@ -3,7 +3,7 @@ ruby file: '.ruby-version'
 gem "jekyll", "~> 4.4.1"
 gem "minima", "~> 2.5"
 group :jekyll_plugins do
-  gem "jekyll-feed", "~> 0.12"
+  gem "jekyll-feed", "~> 0.18"
   # Need https://github.com/jekyll/jekyll-commonmark/pull/44
   gem 'jekyll-commonmark' , github: 'jekyll/jekyll-commonmark'
 end
